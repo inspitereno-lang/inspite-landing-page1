@@ -17,3 +17,4 @@ npm install
 npm run dev
 ```
 # infyinix-landing-pagw-1
+# inspite-landing-page1
